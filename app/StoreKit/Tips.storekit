@@ -1,0 +1,47 @@
+{
+  "identifier" : "9A3C5E10",
+  "nonRenewingSubscriptions" : [],
+  "products" : [
+    {
+      "displayPrice" : "2.00",
+      "familyShareable" : false,
+      "internalID" : "6746000001",
+      "localizations" : [
+        { "description" : "A small tip for Rudero", "displayName" : "Small Tip", "locale" : "en_US" }
+      ],
+      "productID" : "de.rettig.rower.tip.small",
+      "referenceName" : "Small Tip",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "5.00",
+      "familyShareable" : false,
+      "internalID" : "6746000002",
+      "localizations" : [
+        { "description" : "A medium tip for Rudero", "displayName" : "Medium Tip", "locale" : "en_US" }
+      ],
+      "productID" : "de.rettig.rower.tip.medium",
+      "referenceName" : "Medium Tip",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "10.00",
+      "familyShareable" : false,
+      "internalID" : "6746000003",
+      "localizations" : [
+        { "description" : "A large tip for Rudero", "displayName" : "Large Tip", "locale" : "en_US" }
+      ],
+      "productID" : "de.rettig.rower.tip.large",
+      "referenceName" : "Large Tip",
+      "type" : "Consumable"
+    }
+  ],
+  "settings" : {
+    "_failTransactionsEnabled" : false,
+    "_locale" : "en_DE",
+    "_storefront" : "DEU",
+    "_askToBuyEnabled" : false
+  },
+  "subscriptionGroups" : [],
+  "version" : { "major" : 3, "minor" : 0 }
+}

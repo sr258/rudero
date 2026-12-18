@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="3300" height="2200">
+ <!--glyph: "", point size: 100.0, font version: "", template writer version: "138.0.0"-->
+ <g id="Notes">
+  <rect height="2200" id="artboard" style="fill:white;opacity:1" width="3300" x="0" y="0"/>
+  <text style="stroke:none;fill:black;font-family:sans-serif;font-size:13;" transform="matrix(1 0 0 1 263 322)">Rower custom symbol, hand-written template (Regular-M only).</text>
+ </g>
+ <g id="Guides">
+  <line id="Baseline-S" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="696" y2="696"/>
+  <line id="Capline-S" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="625.541" y2="625.541"/>
+  <line id="Baseline-M" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="1126" y2="1126"/>
+  <line id="Capline-M" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="1055.54" y2="1055.54"/>
+  <line id="Baseline-L" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="1556" y2="1556"/>
+  <line id="Capline-L" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="263" x2="3036" y1="1485.54" y2="1485.54"/>
+  <line id="left-margin-Regular-M" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="1392.00" x2="1392.00" y1="1030.79" y2="1150.12"/>
+  <line id="right-margin-Regular-M" fill="none" stroke="#27AAE1" opacity="1" stroke-width="0.5" x1="1493.00" x2="1493.00" y1="1030.79" y2="1150.12"/>
+ </g>
+ <g id="Symbols">
+  <g id="Regular-M" transform="matrix(1 0 0 1 1400.00 1126)">
+   <path d="M3.50 -24.00L6.50 -24.00C8.43 -24.00 10.00 -22.43 10.00 -20.50L10.00 -3.50C10.00 -1.57 8.43 0.00 6.50 0.00L3.50 0.00C1.57 0.00 0.00 -1.57 0.00 -3.50L0.00 -20.50C0.00 -22.43 1.57 -24.00 3.50 -24.00ZM18.50 -42.00L21.50 -42.00C23.43 -42.00 25.00 -40.43 25.00 -38.50L25.00 -3.50C25.00 -1.57 23.43 0.00 21.50 0.00L18.50 0.00C16.57 0.00 15.00 -1.57 15.00 -3.50L15.00 -38.50C15.00 -40.43 16.57 -42.00 18.50 -42.00ZM33.50 -60.00L36.50 -60.00C38.43 -60.00 40.00 -58.43 40.00 -56.50L40.00 -3.50C40.00 -1.57 38.43 0.00 36.50 0.00L33.50 0.00C31.57 0.00 30.00 -1.57 30.00 -3.50L30.00 -56.50C30.00 -58.43 31.57 -60.00 33.50 -60.00ZM48.50 -72.00L51.50 -72.00C53.43 -72.00 55.00 -70.43 55.00 -68.50L55.00 -3.50C55.00 -1.57 53.43 0.00 51.50 0.00L48.50 0.00C46.57 0.00 45.00 -1.57 45.00 -3.50L45.00 -68.50C45.00 -70.43 46.57 -72.00 48.50 -72.00ZM63.50 -52.00L66.50 -52.00C68.43 -52.00 70.00 -50.43 70.00 -48.50L70.00 -3.50C70.00 -1.57 68.43 0.00 66.50 0.00L63.50 0.00C61.57 0.00 60.00 -1.57 60.00 -3.50L60.00 -48.50C60.00 -50.43 61.57 -52.00 63.50 -52.00ZM78.50 -32.00L81.50 -32.00C83.43 -32.00 85.00 -30.43 85.00 -28.50L85.00 -3.50C85.00 -1.57 83.43 0.00 81.50 0.00L78.50 0.00C76.57 0.00 75.00 -1.57 75.00 -3.50L75.00 -28.50C75.00 -30.43 76.57 -32.00 78.50 -32.00Z"/>
+  </g>
+ </g>
+</svg>

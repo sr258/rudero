@@ -1,0 +1,210 @@
+Rower debug export 2026-11-22T16:26:53Z
+App: 0.1.0 (1), Version 17.7.10 (Build 21H450)
+State: reconnecting Cardiofit
+Demo: no
+Device info: assumed, type 0x52, motorised, levels 1-24, metric
+Desired: paused, level 4
+Last command: 20 02 04 00 26
+Reading at 1576.546 s: spm 0, strokes 393, distance 1960 m, kcal 60, grip HR -, console state -, console level -, level changed no
+Totals: strokes 393, distance 1960 m, kcal 60
+Frame log (newest first, time since device start; < received, > sent):
+1584.312 s > 20 02 04 00 26  command paused level 4
+1583.382 s > 20 02 04 00 26  command paused level 4
+1582.395 s > 20 02 04 00 26  command paused level 4
+1581.326 s > 20 02 04 00 26  command paused level 4
+1580.333 s > 20 02 04 00 26  command paused level 4
+1579.351 s > 20 02 04 00 26  command paused level 4
+1578.353 s > 20 02 04 00 26  command paused level 4
+1577.369 s > 20 02 04 00 26  command paused level 4
+1576.546 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1576.358 s > 20 02 04 00 26  command paused level 4
+1575.556 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1575.556 s < 20 02 04 00 26 FF  unknown 6 bytes
+1575.353 s > 20 02 04 00 26  command paused level 4
+1574.372 s > 20 02 04 00 26  command paused level 4
+1573.547 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1573.313 s > 20 02 04 00 26  command paused level 4
+1572.527 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1572.331 s > 20 02 04 00 26  command paused level 4
+1571.507 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1571.319 s > 20 02 04 00 26  command paused level 4
+1570.546 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1570.337 s > 20 02 04 00 26  command paused level 4
+1569.526 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1569.332 s > 20 02 04 00 26  command paused level 4
+1568.507 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1568.315 s > 20 02 04 00 26  command paused level 4
+1567.546 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1567.334 s > 20 02 04 00 26  command paused level 4
+1566.526 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1566.327 s > 20 02 04 00 26  command paused level 4
+1565.566 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1565.379 s > 20 02 04 00 26  command paused level 4
+1564.576 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1564.372 s > 20 02 04 00 26  command paused level 4
+1563.527 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1563.335 s > 20 02 04 00 26  command paused level 4
+1562.567 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1562.333 s > 20 02 04 00 26  command paused level 4
+1561.533 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1561.331 s > 20 02 04 00 26  command paused level 4
+1560.527 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1560.313 s > 20 02 04 00 26  command paused level 4
+1559.597 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1559.369 s > 20 02 04 00 26  command paused level 4
+1558.546 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1558.335 s > 20 02 04 00 26  command paused level 4
+1557.526 s < 20 20 03 93 01 96 00 60 00 00 00 CD  status strokes 393 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1557.526 s < 20 02 11 02 64 F9  unknown 6 bytes
+1557.330 s > 20 02 04 00 26  command paused level 4
+1556.350 s > 20 02 04 00 26  command paused level 4
+1555.547 s < 20 30 00 00 01 96 00 60 00 00 00 47  status spm 0 dist 196 kcal 60 hr - mode 0 lvlChg 0 state - level -
+1555.352 s > 20 02 04 00 26  command paused level 4
+1554.527 s < 20 20 03 93 01 96 00 60 66 00 00 33  status strokes 393 dist 196 kcal 60 hr 102 mode 0 lvlChg 0 state - level -
+1554.527 s < 20 02 04 00 66 FF  unknown 6 bytes
+1554.331 s > 20 02 04 00 26  command paused level 4
+1553.335 s > 20 02 04 00 26  command paused level 4
+1552.547 s < 20 30 00 00 01 96 00 60 66 00 00 AD  status spm 0 dist 196 kcal 60 hr 102 mode 0 lvlChg 0 state - level -
+1552.348 s > 20 02 04 00 26  command paused level 4
+1551.557 s < 20 20 03 93 01 96 00 60 66 00 00 33  status strokes 393 dist 196 kcal 60 hr 102 mode 0 lvlChg 0 state - level -
+1551.318 s > 20 02 04 00 26  command paused level 4
+1550.537 s < 20 30 00 00 01 96 00 60 66 00 00 AD  status spm 0 dist 196 kcal 60 hr 102 mode 0 lvlChg 0 state - level -
+1550.351 s > 20 02 04 00 26  command paused level 4
+1549.547 s < 20 20 03 93 01 96 00 60 61 00 00 2E  status strokes 393 dist 196 kcal 60 hr 97 mode 0 lvlChg 0 state - level -
+1549.547 s < 20 02 04 01 32 FE  unknown 6 bytes
+1549.343 s > 20 02 04 00 26  command paused level 4
+1548.334 s > 20 02 04 00 26  command paused level 4
+1547.507 s < 20 30 00 00 01 96 00 60 5E 00 00 A5  status spm 0 dist 196 kcal 60 hr 94 mode 0 lvlChg 0 state - level -
+1547.313 s > 20 02 04 00 26  command paused level 4
+1546.546 s < 20 20 03 93 01 96 00 60 5E 00 00 2B  status strokes 393 dist 196 kcal 60 hr 94 mode 0 lvlChg 0 state - level -
+1546.351 s > 20 02 04 00 26  command paused level 4
+1545.527 s < 20 30 00 00 01 96 00 60 5D 00 00 A4  status spm 0 dist 196 kcal 60 hr 93 mode 0 lvlChg 0 state - level -
+1545.333 s > 20 02 04 00 26  command paused level 4
+1544.506 s < 20 20 03 93 01 96 00 60 5D 00 00 2A  status strokes 393 dist 196 kcal 60 hr 93 mode 0 lvlChg 0 state - level -
+1544.313 s > 20 02 04 00 26  command paused level 4
+1543.576 s < 20 30 00 00 01 96 00 60 5C 00 00 A3  status spm 0 dist 196 kcal 60 hr 92 mode 0 lvlChg 0 state - level -
+1543.576 s < 20 02 11 02 64 F9  unknown 6 bytes
+1543.332 s > 20 02 04 00 26  command paused level 4
+1542.343 s > 20 02 04 00 26  command paused level 4
+1541.537 s < 20 20 03 93 01 96 00 60 5E 00 00 2B  status strokes 393 dist 196 kcal 60 hr 94 mode 0 lvlChg 0 state - level -
+1541.537 s < 20 02 04 00 99 FE  unknown 6 bytes
+1541.334 s > 20 02 04 00 26  command paused level 4
+1540.487 s < 20 02 04 00 46 FF  unknown 6 bytes
+1540.313 s > 20 02 04 00 26  command paused level 4
+1539.367 s > 20 02 04 00 26  command paused level 4
+1538.537 s < 20 30 00 00 01 96 00 60 60 00 00 A7  status spm 0 dist 196 kcal 60 hr 96 mode 0 lvlChg 0 state - level -
+1538.331 s > 20 02 04 00 26  command paused level 4
+1537.577 s < 20 20 03 93 01 96 00 60 61 00 00 2E  status strokes 393 dist 196 kcal 60 hr 97 mode 0 lvlChg 0 state - level -
+1537.333 s > 20 02 04 00 26  command paused level 4
+1536.560 s < 20 30 00 00 01 96 00 60 61 00 00 A8  status spm 0 dist 196 kcal 60 hr 97 mode 0 lvlChg 0 state - level -
+1536.343 s > 20 02 04 00 26  command paused level 4
+1535.537 s < 20 20 03 93 01 96 00 60 62 00 00 2F  status strokes 393 dist 196 kcal 60 hr 98 mode 0 lvlChg 0 state - level -
+1535.537 s < 20 02 04 01 32 FE  unknown 6 bytes
+1535.333 s > 20 02 04 00 26  command paused level 4
+1534.348 s > 20 02 04 00 26  command paused level 4
+1533.557 s < 20 30 00 00 01 96 00 60 63 00 00 AA  status spm 0 dist 196 kcal 60 hr 99 mode 0 lvlChg 0 state - level -
+1533.350 s > 20 02 04 00 26  command paused level 4
+1532.570 s < 20 20 03 93 01 96 00 60 63 00 00 30  status strokes 393 dist 196 kcal 60 hr 99 mode 0 lvlChg 0 state - level -
+1532.362 s > 20 02 04 00 26  command paused level 4
+1531.546 s < 20 30 00 00 01 96 00 60 64 00 00 AB  status spm 0 dist 196 kcal 60 hr 100 mode 0 lvlChg 0 state - level -
+1531.335 s > 20 02 04 00 26  command paused level 4
+1530.557 s < 20 20 03 93 01 96 00 60 64 00 00 31  status strokes 393 dist 196 kcal 60 hr 100 mode 0 lvlChg 0 state - level -
+1530.362 s > 20 02 04 00 26  command paused level 4
+1529.507 s < 20 30 00 00 01 96 00 60 66 00 00 AD  status spm 0 dist 196 kcal 60 hr 102 mode 0 lvlChg 0 state - level -
+1529.507 s < 20 02 11 02 64 F9  unknown 6 bytes
+1529.312 s > 20 02 04 00 26  command paused level 4
+1528.366 s > 20 02 04 00 26  command paused level 4
+1527.556 s < 20 20 03 93 01 96 00 60 68 00 00 35  status strokes 393 dist 196 kcal 60 hr 104 mode 0 lvlChg 0 state - level -
+1527.556 s < 20 02 04 00 99 FE  unknown 6 bytes
+1527.355 s > 20 02 04 00 26  command paused level 4
+1526.507 s < 20 02 04 00 46 FF  unknown 6 bytes
+1526.339 s > 20 02 04 00 26  command paused level 4
+1525.366 s > 20 02 04 00 26  command paused level 4
+1524.526 s < 20 30 00 00 01 96 00 60 6A 00 00 B1  status spm 0 dist 196 kcal 60 hr 106 mode 0 lvlChg 0 state - level -
+1524.330 s > 20 02 04 00 26  command paused level 4
+1523.536 s < 20 20 03 93 01 96 00 60 6D 00 00 3A  status strokes 393 dist 196 kcal 60 hr 109 mode 0 lvlChg 0 state - level -
+1523.345 s > 20 02 04 00 26  command paused level 4
+1522.578 s < 20 30 00 00 01 96 00 60 6D 00 00 B4  status spm 0 dist 196 kcal 60 hr 109 mode 0 lvlChg 0 state - level -
+1522.345 s > 20 02 04 00 26  command paused level 4
+1521.526 s < 20 20 03 93 01 96 00 60 71 00 00 3E  status strokes 393 dist 196 kcal 60 hr 113 mode 0 lvlChg 0 state - level -
+1521.312 s > 20 02 04 00 26  command paused level 4
+1520.536 s < 20 30 00 26 01 96 00 60 71 00 00 DE  status spm 26 dist 196 kcal 60 hr 113 mode 0 lvlChg 0 state - level -
+1520.342 s > 20 02 04 00 26  command paused level 4
+1519.516 s < 20 20 03 93 01 96 00 60 76 00 00 43  status strokes 393 dist 196 kcal 60 hr 118 mode 0 lvlChg 0 state - level -
+1519.516 s < 20 02 04 00 46 FF  unknown 6 bytes
+1519.330 s > 20 02 04 00 26  command paused level 4
+1518.331 s > 20 02 04 00 26  command paused level 4
+1517.506 s < 20 30 00 26 01 96 00 60 7B 00 00 E8  status spm 26 dist 196 kcal 60 hr 123 mode 0 lvlChg 0 state - level -
+1517.314 s > 20 02 04 00 26  command paused level 4
+1516.546 s < 20 20 03 93 01 96 00 60 7B 00 00 48  status strokes 393 dist 196 kcal 60 hr 123 mode 0 lvlChg 0 state - level -
+1516.546 s < 40 09 22 04 C8 F2  unknown 6 bytes
+1516.332 s > 20 02 04 00 26  command paused level 4
+1515.328 s > 20 02 04 00 26  command paused level 4
+1515.167 s < 20 30 00 26 01 96 00 60 80 00 00 ED  status spm 26 dist 196 kcal 60 hr 128 mode 0 lvlChg 0 state - level -
+1514.966 s > 20 02 04 00 26  command paused level 4
+1513.576 s < 20 20 03 93 01 96 00 60 85 00 00 52  status strokes 393 dist 196 kcal 60 hr 133 mode 0 lvlChg 0 state - level -
+1513.576 s < 20 02 04 00 99 FE  unknown 6 bytes
+1513.372 s > 20 02 04 00 26  command paused level 4
+1512.526 s < 20 02 04 00 4E FF  unknown 6 bytes
+1512.359 s > 20 02 04 00 26  command paused level 4
+1511.686 s < 20 02 04 00 26 FF  unknown 6 bytes
+1511.514 s > 20 02 04 00 26  command paused level 4
+1511.171 s > 20 02 04 00 26  command paused level 4
+1510.516 s < 20 30 00 26 01 96 00 60 8A 00 00 F7  status spm 26 dist 196 kcal 60 hr 138 mode 0 lvlChg 0 state - level -
+1510.332 s > 20 01 04 00 25  command running level 4
+1509.556 s < 20 20 03 91 01 95 00 59 8F 00 00 52  status strokes 391 dist 195 kcal 59 hr 143 mode 0 lvlChg 0 state - level -
+1509.368 s > 20 01 04 00 25  command running level 4
+1508.567 s < 20 30 00 16 01 95 00 59 8F 00 00 E4  status spm 16 dist 195 kcal 59 hr 143 mode 0 lvlChg 0 state - level -
+1508.370 s > 20 01 04 00 25  command running level 4
+1507.576 s < 20 20 03 91 01 95 00 59 90 00 00 53  status strokes 391 dist 195 kcal 59 hr 144 mode 0 lvlChg 0 state - level -
+1507.372 s > 20 01 04 00 25  command running level 4
+1506.526 s < 20 30 00 18 01 95 00 59 90 00 00 E7  status spm 18 dist 195 kcal 59 hr 144 mode 0 lvlChg 0 state - level -
+1506.315 s > 20 01 04 00 25  command running level 4
+1505.566 s < 20 20 03 90 01 95 00 59 91 00 00 53  status strokes 390 dist 195 kcal 59 hr 145 mode 0 lvlChg 0 state - level -
+1505.364 s > 20 01 04 00 25  command running level 4
+1504.576 s < 20 30 00 18 01 95 00 59 91 00 00 E8  status spm 18 dist 195 kcal 59 hr 145 mode 0 lvlChg 0 state - level -
+1504.369 s > 20 01 04 00 25  command running level 4
+1503.586 s < 20 20 03 90 01 95 00 59 93 00 00 55  status strokes 390 dist 195 kcal 59 hr 147 mode 0 lvlChg 0 state - level -
+1503.373 s > 20 01 04 00 25  command running level 4
+1502.536 s < 20 30 00 18 01 94 00 59 93 00 00 E9  status spm 18 dist 194 kcal 59 hr 147 mode 0 lvlChg 0 state - level -
+1502.536 s < 40 05 22 04 A8 F2  unknown 6 bytes
+1502.342 s > 20 01 04 00 25  command running level 4
+1501.369 s > 20 01 04 00 25  command running level 4
+1500.556 s < 20 20 03 88 01 94 00 59 95 00 00 4E  status strokes 388 dist 194 kcal 59 hr 149 mode 0 lvlChg 0 state - level -
+1500.556 s < 20 01 04 01 2A FE  unknown 6 bytes
+1500.364 s > 20 01 04 00 25  command running level 4
+1499.337 s > 20 01 04 00 25  command running level 4
+1498.546 s < 20 30 00 20 01 94 00 59 97 00 00 F5  status spm 20 dist 194 kcal 59 hr 151 mode 0 lvlChg 0 state - level -
+1498.335 s > 20 01 04 00 25  command running level 4
+1497.557 s < 20 20 03 88 01 94 00 59 9A 00 00 53  status strokes 388 dist 194 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1497.315 s > 20 01 04 00 25  command running level 4
+1496.536 s < 20 30 00 20 01 94 00 59 9A 00 00 F8  status spm 20 dist 194 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1496.342 s > 20 01 04 00 25  command running level 4
+1495.567 s < 20 20 03 88 01 94 00 59 9A 00 00 53  status strokes 388 dist 194 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1495.343 s > 20 01 04 00 25  command running level 4
+1494.594 s < 20 30 00 20 01 93 00 59 9A 00 00 F7  status spm 20 dist 193 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1494.594 s < 20 01 11 02 54 F9  unknown 6 bytes
+1494.373 s > 20 01 04 00 25  command running level 4
+1493.373 s > 20 01 04 00 25  command running level 4
+1492.576 s < 20 20 03 87 01 93 00 59 9A 00 00 51  status strokes 387 dist 193 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1492.363 s > 20 01 04 00 25  command running level 4
+1491.587 s < 20 30 00 16 01 93 00 59 9A 00 00 ED  status spm 16 dist 193 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1491.373 s > 20 01 04 00 25  command running level 4
+1490.536 s < 20 20 03 86 01 93 00 59 9A 00 00 50  status strokes 386 dist 193 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1490.328 s > 20 01 04 00 25  command running level 4
+1489.576 s < 20 30 00 16 01 93 00 59 9A 00 00 ED  status spm 16 dist 193 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1489.388 s > 20 01 04 00 25  command running level 4
+1488.526 s < 20 20 03 85 01 92 00 59 9A 00 00 4E  status strokes 385 dist 192 kcal 59 hr 154 mode 0 lvlChg 0 state - level -
+1488.330 s > 20 01 04 00 25  command running level 4
+1487.566 s < 20 30 00 18 01 92 00 59 9B 00 00 EF  status spm 18 dist 192 kcal 59 hr 155 mode 0 lvlChg 0 state - level -
+1487.566 s < 20 01 11 02 54 F9  unknown 6 bytes
+1487.374 s > 20 01 04 00 25  command running level 4
+1486.331 s > 20 01 04 00 25  command running level 4
+1485.526 s < 20 20 03 84 01 92 00 59 9D 00 00 50  status strokes 384 dist 192 kcal 59 hr 157 mode 0 lvlChg 0 state - level -
+1485.331 s > 20 01 04 00 25  command running level 4
+1484.566 s < 20 30 00 18 01 92 00 59 9D 00 00 F1  status spm 18 dist 192 kcal 59 hr 157 mode 0 lvlChg 0 state - level -
+1484.363 s > 20 01 04 00 25  command running level 4
+1483.546 s < 20 20 03 84 01 92 00 59 9F 00 00 52  status strokes 384 dist 192 kcal 59 hr 159 mode 0 lvlChg 0 state - level -
+1483.346 s > 20 01 04 00 25  command running level 4
+1482.586 s < 20 30 00 17 01 91 00 58 9F 00 00 F0  status spm 17 dist 191 kcal 58 hr 159 mode 0 lvlChg 0 state - level -
+1482.373 s > 20 01 04 00 25  command running level 4

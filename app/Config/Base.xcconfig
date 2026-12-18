@@ -1,0 +1,6 @@
+// Shared build settings. Signing team lives in Local.xcconfig (git-ignored).
+MARKETING_VERSION = 0.1.0
+CURRENT_PROJECT_VERSION = 1
+// Contact address of the "Device not supported" mail link; empty hides the link. Set it in Local.xcconfig.
+CONTACT_EMAIL =
+#include? "Local.xcconfig"

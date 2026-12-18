@@ -1,0 +1,4 @@
+// Copy to Local.xcconfig (git-ignored) and set your Apple developer team id.
+DEVELOPMENT_TEAM = XXXXXXXXXX
+// Contact address of the "Device not supported" mail link (optional; empty or absent hides the link).
+CONTACT_EMAIL = you@example.com

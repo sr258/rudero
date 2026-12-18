@@ -1,0 +1,5 @@
+# ADR 0006: Schema v2: saved plans
+
+Status: accepted (S06).
+
+The user's interval workouts (UC-10 AC2), and from S07 on custom resistance programs, are stored in the same SwiftData store as the workouts, in a new model `SavedPlan` (`id`, `kindRaw` (`"intervals"`, later `"program"`), `name`, `planData` = JSON of the RowerKit plan value, `createdAt`, `updatedAt`). It follows ADR 0002: every attribute has a default, no unique constraint and no relationship, so CloudKit sync stays possible. One generic model with a JSON payload instead of one model per plan type keeps the schema stable while the plan types evolve in `RowerKit` (their `Codable` conformance must stay backward compatible). `RowerSchemaV2` (2.0.0) contains the unchanged V1 `Workout` class and `SavedPlan`; `RowerMigrationPlan` has one lightweight stage V1 → V2, since only an entity is added. The migration is covered by a test that writes a store with the V1 schema and opens it through `WorkoutStore` (`app/RowerTests/WorkoutStoreTests.swift`). `WorkoutStore` stays the only type that touches SwiftData (`savedIntervals()`, `saveInterval(_:)`, `deleteInterval(id:)`; `deleteAll()` also removes the plans).
